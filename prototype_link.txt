@@ -1,0 +1,3 @@
+Prototype link (Figma): PASTE YOUR LINK HERE
+
+How to get it: open the file in Figma, switch to Prototype mode, click Share (top right), then Copy link.
